@@ -15,7 +15,7 @@ var(
 
 func main() {
 	// Mensajes de incio
-	fmt.Print("RateLiminter iniciado \n")
+	fmt.Print("RateLiminter iniciado \nCorriendo en http://localhost:8080\n")
     fmt.Printf("Apuntando a %s \n",backend)
 	fmt.Printf("Maximo de %d solicitudes por minuto \n",request)
 
